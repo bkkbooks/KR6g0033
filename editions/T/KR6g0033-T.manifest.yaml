@@ -1,0 +1,468 @@
+canonical_identifier: bkk:krp/KR6g0033/T/v1
+canonical_location: https://kanripo.org/bkk/KR6g0033/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 大方等無想經
+  identifiers:
+    krp: KR6g0033
+    cbeta: T12n0387
+    cbeta_old_id: T12n0387
+    authorityid: CA0000703
+    json_key: T0387
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T12/T12n0387.xml
+    old_id: T12n0387
+  edition:
+    short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6g0033_000-T.yaml, hash: 'sha256:9c5ea0527e9dfe91ba7ee8f529166c47c293bdbf9505e06e6d4eeb10325ec096'}
+  - {seq: 1, filename: KR6g0033_001-T.yaml, hash: 'sha256:c716eda80b38c26e4a95881179870a3a600dc8a4825387bc2d42e6e4b399db9a'}
+  - {seq: 2, filename: KR6g0033_002-T.yaml, hash: 'sha256:c74340d8007493cea13749e90e18fed1a5252855782bbde23cf63e9e3fc09c49'}
+  - {seq: 3, filename: KR6g0033_003-T.yaml, hash: 'sha256:c8113acc344ed02a2a2a18ca4debd98dbe4e809b4f789bd91786ad8bab89878c'}
+  - {seq: 4, filename: KR6g0033_004-T.yaml, hash: 'sha256:95fa6ae8042d35f78c8f4db4636ed0d56229ec4a0a598a1f3ff705ea0af963e0'}
+  - {seq: 5, filename: KR6g0033_005-T.yaml, hash: 'sha256:c461dee8a40a9432d91ee9607091e7e1d03568059fd34fb0e69a466a1fcbbe81'}
+  - {seq: 6, filename: KR6g0033_006-T.yaml, hash: 'sha256:2b3d5f24091ae04227cb5440f52a5a1e48f7e268930a157ccb180781951c410f'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6g0033_000-T.markers.yaml, hash: 'sha256:a201d7ca51d5bc939a48d8baafcc6e3538ca302f4b0ac401265181f4688a60df'}
+  - {seq: 1, role: markers, filename: assets/KR6g0033_001-T.markers.yaml, hash: 'sha256:a744a36e75af339db3213a7c2f3227f7fc81867889dbd39571719c8daa14ac77'}
+  - {seq: 2, role: markers, filename: assets/KR6g0033_002-T.markers.yaml, hash: 'sha256:9038685ee8e94de7c3b5918946cd24e9243051450fc7db10570837cebf42ad98'}
+  - {seq: 3, role: markers, filename: assets/KR6g0033_003-T.markers.yaml, hash: 'sha256:2475827749535b7c1694b4f1afd6879bd305534b411e1adb5d5933e8d26ee662'}
+  - {seq: 4, role: markers, filename: assets/KR6g0033_004-T.markers.yaml, hash: 'sha256:10745a0bc36edd15c91390f37990430e11e24a50f1087ad75c6281772ac81ba5'}
+  - {seq: 5, role: markers, filename: assets/KR6g0033_005-T.markers.yaml, hash: 'sha256:57a4b76a287387ef14934cef356aac52124865bfd66f134b1c429d7b693a5455'}
+  - {seq: 6, role: markers, filename: assets/KR6g0033_006-T.markers.yaml, hash: 'sha256:0944c126cde4414519f9537b823edf157f82bd45c6cea2621d6c3b80aa43af53'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6g0033_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 7488
+  label: 大方等無想經卷第一
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6g0033_T_001-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 1 大眾健度
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6g0033_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 7388
+  label: 大方等無想經卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6g0033_T_002-mulu-1
+    span:
+    - body
+    - 3506
+    - 3506
+  label: 2 三昧健度
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6g0033_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 7186
+  label: 大方等無想經卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6g0033_T_003-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 3 陀羅尼健度
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6g0033_T_003-mulu-2
+    span:
+    - body
+    - 801
+    - 801
+  label: 4 密語健度
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6g0033_T_003-mulu-3
+    span:
+    - body
+    - 1250
+    - 1250
+  label: 5 轉生有藏健度
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6g0033_T_003-mulu-4
+    span:
+    - body
+    - 1506
+    - 1506
+  label: 6 得轉生死業煩惱健度
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6g0033_T_003-mulu-5
+    span:
+    - body
+    - 1741
+    - 1741
+  label: 7 智狂入健度
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6g0033_T_003-mulu-6
+    span:
+    - body
+    - 1948
+    - 1948
+  label: 8 解脫轉福德藏法門健度
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6g0033_T_003-mulu-7
+    span:
+    - body
+    - 2147
+    - 2147
+  label: 9 解脫有德轉藏健度
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6g0033_T_003-mulu-8
+    span:
+    - body
+    - 2355
+    - 2355
+  label: 10 轉功德行健度
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6g0033_T_003-mulu-9
+    span:
+    - body
+    - 2594
+    - 2594
+  label: 11 雲虛空生健度
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6g0033_T_003-mulu-10
+    span:
+    - body
+    - 2768
+    - 2768
+  label: 12 電光轉健度
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6g0033_T_003-mulu-11
+    span:
+    - body
+    - 2955
+    - 2955
+  label: 13 電轉健度
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6g0033_T_003-mulu-12
+    span:
+    - body
+    - 3161
+    - 3161
+  label: 14 神通健度
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6g0033_T_003-mulu-13
+    span:
+    - body
+    - 3344
+    - 3344
+  label: 15 寶雹健度
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6g0033_T_003-mulu-14
+    span:
+    - body
+    - 3537
+    - 3537
+  label: 16 金剛智健度
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6g0033_T_003-mulu-15
+    span:
+    - body
+    - 3745
+    - 3745
+  label: 17 無盡健度
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6g0033_T_003-mulu-16
+    span:
+    - body
+    - 3907
+    - 3907
+  label: 18 正行健度
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6g0033_T_003-mulu-17
+    span:
+    - body
+    - 4110
+    - 4110
+  label: 19 師子吼健度
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6g0033_T_003-mulu-18
+    span:
+    - body
+    - 4303
+    - 4303
+  label: 20 師子吼神通健度
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6g0033_T_003-mulu-19
+    span:
+    - body
+    - 4476
+    - 4476
+  label: 21 善方便健度
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6g0033_T_003-mulu-20
+    span:
+    - body
+    - 4677
+    - 4677
+  label: 22 神通健度
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6g0033_T_003-mulu-21
+    span:
+    - body
+    - 4847
+    - 4847
+  label: 23 金翅鳥健度
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6g0033_T_003-mulu-22
+    span:
+    - body
+    - 5034
+    - 5034
+  label: 24 大捨健度
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6g0033_T_003-mulu-23
+    span:
+    - body
+    - 5212
+    - 5212
+  label: 25 無畏健度
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6g0033_T_003-mulu-24
+    span:
+    - body
+    - 5387
+    - 5387
+  label: 26 入行健度
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6g0033_T_003-mulu-25
+    span:
+    - body
+    - 5546
+    - 5546
+  label: 27 至心健度
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6g0033_T_003-mulu-26
+    span:
+    - body
+    - 5715
+    - 5715
+  label: 28 勇力健度
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6g0033_T_003-mulu-27
+    span:
+    - body
+    - 5897
+    - 5897
+  label: 29 善健度
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6g0033_T_003-mulu-28
+    span:
+    - body
+    - 6068
+    - 6068
+  label: 30 神通健度
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6g0033_T_003-mulu-29
+    span:
+    - body
+    - 6262
+    - 6262
+  label: 31 智健度
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6g0033_T_003-mulu-30
+    span:
+    - body
+    - 6429
+    - 6429
+  label: 32 智寶藏健度
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6g0033_T_003-mulu-31
+    span:
+    - body
+    - 6635
+    - 6635
+  label: 33 施健度
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6g0033_T_003-mulu-32
+    span:
+    - body
+    - 6802
+    - 6802
+  label: 34 福田健度
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6g0033_T_003-mulu-33
+    span:
+    - body
+    - 6999
+    - 6999
+  label: 35 正法健度
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6g0033_T_004-juan-start
+    span:
+    - body
+    - 0
+    - 6855
+  label: 大方等無想經卷第四
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6g0033_T_004-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 36 如來涅槃健度
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6g0033_T_005-juan-start
+    span:
+    - body
+    - 0
+    - 6036
+  label: 大方等無想經卷第五
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6g0033_T_005-mulu-1
+    span:
+    - body
+    - 10
+    - 10
+  label: 37 增長健度
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6g0033_T_006-juan-start
+    span:
+    - body
+    - 0
+    - 5901
+  label: 大方等無想經卷第六
+  type: juan
+  level: 1
+hash: sha256:c047768662af505951bf171f3c51fcbe83bd8ff240fed5020b595bd05429f109
