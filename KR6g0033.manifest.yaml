@@ -34,19 +34,20 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6g0033_000.yaml, hash: 'sha256:9c5ea0527e9dfe91ba7ee8f529166c47c293bdbf9505e06e6d4eeb10325ec096'}
-  - {seq: 1, filename: KR6g0033_001.yaml, hash: 'sha256:bb01ea3a7cb572a9d88932e38ad1708e8b6480dcb5d3bd15b0f43cc542bf51f4'}
-  - {seq: 2, filename: KR6g0033_002.yaml, hash: 'sha256:07142c2365078473c945779caa0bbdf566c2232446a882704e2e5f2c71c22e4b'}
-  - {seq: 3, filename: KR6g0033_003.yaml, hash: 'sha256:40524fa36beb8af27a92c1d9b346cb794336cf960e81dac22edf78bf947fbb6f'}
-  - {seq: 4, filename: KR6g0033_004.yaml, hash: 'sha256:215eb0520ca7aebf07498f8f168fc90934820cb54e3e0c6da5d4b887250ffe0d'}
-  - {seq: 5, filename: KR6g0033_005.yaml, hash: 'sha256:a06de59319f1e51391c2bd874b4e88b3893184d63d38be1e4e416c1b0f236b6b'}
-  - {seq: 6, filename: KR6g0033_006.yaml, hash: 'sha256:31154ecb4eafb9295482b9e9767f961d0d839976a45bf39f91450237af0060c0'}
+  - {seq: 1, filename: KR6g0033_001.yaml, hash: 'sha256:c716eda80b38c26e4a95881179870a3a600dc8a4825387bc2d42e6e4b399db9a'}
+  - {seq: 2, filename: KR6g0033_002.yaml, hash: 'sha256:c74340d8007493cea13749e90e18fed1a5252855782bbde23cf63e9e3fc09c49'}
+  - {seq: 3, filename: KR6g0033_003.yaml, hash: 'sha256:c8113acc344ed02a2a2a18ca4debd98dbe4e809b4f789bd91786ad8bab89878c'}
+  - {seq: 4, filename: KR6g0033_004.yaml, hash: 'sha256:95fa6ae8042d35f78c8f4db4636ed0d56229ec4a0a598a1f3ff705ea0af963e0'}
+  - {seq: 5, filename: KR6g0033_005.yaml, hash: 'sha256:c461dee8a40a9432d91ee9607091e7e1d03568059fd34fb0e69a466a1fcbbe81'}
+  - {seq: 6, filename: KR6g0033_006.yaml, hash: 'sha256:2b3d5f24091ae04227cb5440f52a5a1e48f7e268930a157ccb180781951c410f'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6g0033_001.markers.yaml, hash: 'sha256:ede3786fbfac41de3e0ef08877228592610c62c540a08cedbefe34839e1848b6'}
-  - {seq: 2, role: markers, filename: assets/KR6g0033_002.markers.yaml, hash: 'sha256:515fa18af150b9e8c6545598cfad51826b97fa7674ebaf2e1caf1e05902270cb'}
-  - {seq: 3, role: markers, filename: assets/KR6g0033_003.markers.yaml, hash: 'sha256:2d5d1698373fe5fe33a58a981041706d6865c34efe354d6f80fb2b6f70395207'}
-  - {seq: 4, role: markers, filename: assets/KR6g0033_004.markers.yaml, hash: 'sha256:4b7bb7ee55c89b3d5dbf8008cdf162f61e3ca717c7aafda46de5d296e466470d'}
-  - {seq: 5, role: markers, filename: assets/KR6g0033_005.markers.yaml, hash: 'sha256:6fa5310509b895654d74c1643139e7303ed442d51c5779e15ff6112052c04538'}
-  - {seq: 6, role: markers, filename: assets/KR6g0033_006.markers.yaml, hash: 'sha256:835c4daf9022a0021bf61bdd0f73faf0fae2b4d7aa07cd21dbda17e1921a3f2b'}
+  - {seq: 0, role: markers, filename: assets/KR6g0033_000.markers.yaml, hash: 'sha256:4d00db3b67902ac3c7aaadd8d71cdb68f6983ace8620e2d130062cb706342082'}
+  - {seq: 1, role: markers, filename: assets/KR6g0033_001.markers.yaml, hash: 'sha256:0992cb8f3ba1c898d3bde6db0962eb83ec4602c660fb30605fdd936c61fc1e62'}
+  - {seq: 2, role: markers, filename: assets/KR6g0033_002.markers.yaml, hash: 'sha256:baf323be3aaf36f130cee0736201d0e56f784780ec4930e088b71342921ed68f'}
+  - {seq: 3, role: markers, filename: assets/KR6g0033_003.markers.yaml, hash: 'sha256:6037f20db28882777db77bf093d05ef55c74a59f4da95a4d5dcba8ec34a2c1f6'}
+  - {seq: 4, role: markers, filename: assets/KR6g0033_004.markers.yaml, hash: 'sha256:2246af0d37da8d64dbdd61f54a12abb606ec649e8a4635bd77687b6354ddee91'}
+  - {seq: 5, role: markers, filename: assets/KR6g0033_005.markers.yaml, hash: 'sha256:b1b0f5376fe2252c80a4d40f870b4e03005282f27231c019698ef75881e0cbeb'}
+  - {seq: 6, role: markers, filename: assets/KR6g0033_006.markers.yaml, hash: 'sha256:f864431fc1ea3debd54d0862037796876182a608e1dd39b4defa5114114a8fd7'}
 table_of_contents:
 - ref:
     seq: 1
@@ -478,7 +479,4 @@ table_of_contents:
   label: 大方等無想經卷第六
   type: juan
   level: 1
-hash: sha256:0afebfed57b3c92582e1cb521f6a43f243eeb77c5942961f6d1142c52b42817a
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:1453c97780faec39c43f83c16d9031fcc89b09a017134ad87a5f80b89a6bb7b8
